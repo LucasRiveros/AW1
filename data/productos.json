@@ -1,0 +1,104 @@
+{
+    "eventos": [
+        {
+            "id": 1,
+            "nombre": "Fashion Week Buenos Aires",
+            "descripcion": "Entrada VIP para el evento más esperado del año en moda argentina.",
+            "precio": 150000,
+            "imagen": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Fashion Week Buenos Aires"
+        },
+        {
+            "id": 2,
+            "nombre": "Panel de moda sostenible",
+            "descripcion": "Acceso al panel con referentes de la moda consciente y sustentable.",
+            "precio": 45000,
+            "imagen": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Panel de moda sostenible"
+        },
+        {
+            "id": 3,
+            "nombre": "Lanzamiento de colección",
+            "descripcion": "Invitación exclusiva al lanzamiento de la nueva colección primavera-verano.",
+            "precio": 85000,
+            "imagen": "https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Lanzamiento de colección"
+        }
+    ],
+    "servicios": [
+        {
+            "id": 4,
+            "nombre": "Asesoría de imagen personal",
+            "descripcion": "Sesión de 2 horas para definir tu estilo y armar looks que te representen.",
+            "precio": 120000,
+            "imagen": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Asesoría de imagen"
+        },
+        {
+            "id": 5,
+            "nombre": "Creación de contenido",
+            "descripcion": "Pack de fotos y videos profesionales para tus redes sociales.",
+            "precio": 95000,
+            "imagen": "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Creación de contenido"
+        },
+        {
+            "id": 6,
+            "nombre": "Colaboración con marcas",
+            "descripcion": "Consultoría para desarrollar una campaña auténtica y efectiva.",
+            "precio": 250000,
+            "imagen": "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Colaboración con marcas"
+        }
+    ],
+    "tienda": [
+        {
+            "id": 7,
+            "nombre": "Blazer oversized",
+            "descripcion": "Blazer liviano de corte amplio, ideal para un look elegante y relajado.",
+            "precio": 89990,
+            "imagen": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Blazer oversize blanco"
+        },
+        {
+            "id": 8,
+            "nombre": "Lentes de sol",
+            "descripcion": "Un accesorio clásico para completar tus looks de todos los días.",
+            "precio": 34990,
+            "imagen": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Lentes de sol"
+        },
+        {
+            "id": 9,
+            "nombre": "Cartera de cuero",
+            "descripcion": "Cartera versátil con espacio para llevar todo lo que necesitás.",
+            "precio": 59990,
+            "imagen": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Cartera de cuero"
+        },
+        {
+            "id": 10,
+            "nombre": "Aros dorados",
+            "descripcion": "Aros dorados para sumar un detalle especial a cualquier conjunto.",
+            "precio": 22990,
+            "imagen": "https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Aros dorados"
+        },
+        {
+            "id": 11,
+            "nombre": "Pañuelo de seda",
+            "descripcion": "Pañuelo estampado que podés usar en el cuello, cabello o cartera.",
+            "precio": 28990,
+            "imagen": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Pañuelo de seda"
+        },
+        {
+            "id": 12,
+            "nombre": "Cinturón trenzado",
+            "descripcion": "Cinturón de cuero trenzado para darle un toque único a tu outfit.",
+            "precio": 32990,
+            "imagen": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+            "imagenAlt": "Cinturón trenzado"
+        }
+    ]
+}

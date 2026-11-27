@@ -82,7 +82,8 @@ img {
 }
 
 .main-nav a:hover,
-.main-nav a.active {
+.main-nav a.active,
+.main-nav button:hover {
     color: var(--text);
 }
 
@@ -97,12 +98,42 @@ img {
     left: 0;
 }
 
+.nav-logout {
+    border: 0;
+    padding: 0;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    cursor: pointer;
+}
+
 .nav-icons {
     display: flex;
     align-items: center;
     gap: 16px;
     color: var(--text);
     font-size: 1.15rem;
+}
+
+/* Badge del carrito */
+.carrito-enlace {
+    position: relative;
+}
+
+.carrito-badge {
+    position: absolute;
+    top: -8px;
+    right: -12px;
+    background: var(--accent);
+    color: white;
+    font-size: 0.7rem;
+    min-width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
 }
 
 .page-shell {
@@ -452,6 +483,175 @@ img {
 
 .product-info {
     padding: 14px 14px 18px;
+}
+
+.product-description {
+    min-height: 4.5em;
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+.product-price {
+    font-weight: 600;
+}
+
+.quantity-control {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.quantity-control button {
+    width: 32px;
+    height: 32px;
+    border: 1px solid var(--line);
+    background: transparent;
+    font: inherit;
+    cursor: pointer;
+}
+
+.quantity-control button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.btn-add-cart {
+    margin-top: 12px;
+    width: 100%;
+}
+
+.productos-destacados {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.productos-destacados h2 {
+    margin-bottom: 28px;
+    font-size: clamp(2rem, 2.6vw, 3rem);
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.destacados-subtitulo {
+    margin-top: 32px;
+    margin-bottom: 16px;
+    font-size: 1.4rem;
+    font-family: Georgia, "Times New Roman", serif;
+    color: var(--text);
+}
+
+/* ============================================
+   Estilos del carrito
+   ============================================ */
+
+.carrito-vacio {
+    text-align: center;
+    padding: 60px 20px;
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid var(--line);
+}
+
+.carrito-vacio p {
+    font-size: 1.2rem;
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+.carrito-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.carrito-item {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 20px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid var(--line);
+}
+
+.carrito-item-imagen {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.carrito-item-info h3 {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+    font-family: Georgia, "Times New Roman", serif;
+}
+
+.carrito-item-precio {
+    color: var(--muted);
+    margin: 0 0 4px;
+}
+
+.carrito-item-cantidad {
+    margin: 0 0 4px;
+}
+
+.carrito-item-subtotal {
+    font-weight: 600;
+    margin: 0 0 12px;
+}
+
+.btn-eliminar {
+    background: transparent;
+    border: 1px solid var(--line);
+    color: var(--muted);
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.btn-eliminar:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.carrito-resumen {
+    margin-top: 24px;
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid var(--line);
+}
+
+.carrito-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.carrito-total-precio {
+    font-size: 1.5rem;
+    color: var(--accent-dark);
+}
+
+.carrito-acciones {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+}
+
+@media (max-width: 600px) {
+    .carrito-item {
+        grid-template-columns: 80px 1fr;
+        gap: 12px;
+    }
+    
+    .carrito-item-imagen {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .carrito-acciones {
+        flex-direction: column;
+    }
 }
 
 .product-meta {
